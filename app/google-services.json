@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11210417676",
+    "project_id": "familypointz",
+    "storage_bucket": "familypointz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11210417676:android:93094e84106b39c8baf029",
+        "android_client_info": {
+          "package_name": "com.cambarbosa.familypointz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEtT3DgKhgKT80H4CShVS28ADUbCM3gXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
